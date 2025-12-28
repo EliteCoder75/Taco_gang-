@@ -59,6 +59,12 @@ body {
     letter-spacing: 2px;
 }
 
+.logo-image {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
 .nav-menu {
     display: flex;
     list-style: none;
@@ -108,7 +114,7 @@ body {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, var(--primary-green) 0%, var(--accent-brown) 100%);
+    background: linear-gradient(rgba(31, 43, 33, 0.7), rgba(34, 23, 18, 0.7)), url('images/couverture-acceuil.png') center/cover no-repeat;
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -191,37 +197,58 @@ body {
 }
 
 .location-card {
-    background: var(--light-gray);
-    padding: 2rem;
+    background: var(--white);
     border-radius: 15px;
     text-align: center;
     transition: all 0.3s ease;
     border: 3px solid transparent;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 .location-card:hover {
     transform: translateY(-10px);
     border-color: var(--primary-pink);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.location-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.location-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.location-card:hover .location-image img {
+    transform: scale(1.1);
 }
 
 .location-card h3 {
     font-family: 'Bebas Neue', cursive;
     font-size: 2rem;
     color: var(--primary-green);
-    margin-bottom: 0.5rem;
+    margin: 1.5rem 0 0.5rem;
+    padding: 0 2rem;
     letter-spacing: 1px;
 }
 
 .location-address {
     color: var(--text-dark);
     margin-bottom: 1.5rem;
+    padding: 0 2rem;
 }
 
 .social-links {
     display: flex;
     gap: 1rem;
     justify-content: center;
+    padding: 0 2rem 2rem;
 }
 
 .social-btn {
@@ -285,6 +312,25 @@ body {
     margin-bottom: 1rem;
 }
 
+.menu-image {
+    width: 100%;
+    height: 200px;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.menu-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover .menu-image img {
+    transform: scale(1.1);
+}
+
 .menu-item h3 {
     font-family: 'Bebas Neue', cursive;
     font-size: 1.8rem;
@@ -335,6 +381,19 @@ body {
 
 .quality-list li:last-child {
     border-bottom: none;
+}
+
+.quality-image {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.quality-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
 }
 
 .image-placeholder {
